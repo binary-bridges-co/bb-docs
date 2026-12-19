@@ -1,0 +1,11 @@
+{
+  "repository": "binary-bridges-co/bb-docs",
+  "platform": "web",
+  "base": "main",
+  "check": "npm run verify",
+  "check_cloud": "npm run build && npm run test:coverage",
+  "run": "npm run build, then npm run preview serves the built site on http://localhost:4321; stop it by ending that process",
+  "rules": ["CLAUDE.md", "README.md"],
+  "agents_at_once": null,
+  "public_tracker": true
+}
