@@ -42,7 +42,7 @@ repositories → shaping → worktree → spec and tickets → implement → val
 | 2. Shaping | A wayfinder map, research or grilling only when the task needs it; most tasks need none |
 | 3. Worktree | `.claude/worktrees/<slug>` from `origin/main`, branch `docs/<slug>` or `feat/<slug>` |
 | 4. Spec and tickets | The spec (`/to-spec`) and its tickets (`/to-tickets`) as GitHub issues, before any change. A small change is one issue. No plan file. This repository is public: nothing private goes into an issue |
-| 5. Implement | Tests first where there is code (`/implement`, `tdd`); every fact sourced `file:line` in the fact sheet; both locales |
+| 5. Implement | Tests first where there is code; every fact sourced `file:line` in the fact sheet; both locales. A spec is built by `deliver`, started from `../bb-context`, with the facts in `docs/agents/delivery.json`; by hand, `/implement` with `tdd` |
 | 6. Validate | `npm run dev` or `npm run preview`: read the changed pages in both locales, in **both themes** and at **375px** |
 | 7. Iterate | Until it reads right and `npm run verify` is green, with a test for every behaviour and every fix |
 | 8. Review | `/code-review` against `origin/main`: the content rules of §3, and the spec |
